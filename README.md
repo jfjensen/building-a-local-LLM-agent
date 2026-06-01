@@ -205,3 +205,9 @@ jfj-alternative/
 ```
 
 > **Note:** Examples 02–05 use paths relative to your working directory for `skills/` and `history/`. Always run those scripts from inside their subdirectory.
+
+---
+
+## License
+
+[MIT](LICENSE) © 2026 Jes Fink-Jensen
